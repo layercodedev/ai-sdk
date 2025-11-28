@@ -1,0 +1,60 @@
+{
+  "author": "Layercode",
+  "license": "MIT",
+  "name": "@layercode/ai-sdk",
+  "version": "0.0.1",
+  "description": "Layercode AI SDK - ChatTransport for Vercel AI SDK",
+  "type": "module",
+  "main": "dist/layercode-ai-sdk.esm.js",
+  "module": "dist/layercode-ai-sdk.esm.js",
+  "browser": "dist/layercode-ai-sdk.min.js",
+  "types": "dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/layercode-ai-sdk.esm.js",
+      "require": "./dist/layercode-ai-sdk.min.js",
+      "types": "./dist/types/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "clean": "rimraf dist",
+    "prebuild": "npm run clean"
+  },
+  "keywords": [
+    "layercode",
+    "ai",
+    "sdk",
+    "vercel",
+    "chat",
+    "transport",
+    "websocket"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/layercodedev/ai-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/layercodedev/ai-sdk/issues"
+  },
+  "homepage": "https://github.com/layercodedev/ai-sdk#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^25.0.0",
+    "@rollup/plugin-node-resolve": "^15.0.0",
+    "@rollup/plugin-typescript": "^11.0.0",
+    "rimraf": "^6.0.1",
+    "rollup": "^4.0.0",
+    "tslib": "^2.5.0",
+    "typescript": "^5.8.2"
+  },
+  "peerDependencies": {
+    "ai": ">=5.0.0"
+  }
+}
